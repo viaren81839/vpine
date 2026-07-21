@@ -1,0 +1,1 @@
+Basic starter assembled from the chat. Replace placeholders with the full code from the conversation.
